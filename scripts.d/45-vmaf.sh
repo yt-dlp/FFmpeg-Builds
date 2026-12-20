@@ -1,7 +1,12 @@
 #!/bin/bash
 
 SCRIPT_REPO="https://github.com/Netflix/vmaf.git"
-SCRIPT_COMMIT="cf677baaa039723876fff8c2677164f25102e684"
+SCRIPT_COMMIT="159f2da61118d3b9f20f0ae39cf6bfa7a6057a82"
+
+ffbuild_depends() {
+    echo base
+    echo zimg
+}
 
 ffbuild_enabled() {
     return 0
@@ -21,6 +26,7 @@ ffbuild_dockerbuild() {
         -Denable_tests=false
         -Denable_docs=false
         -Denable_float=true
+        -Denable_zimg=true
     )
 
     if [[ $TARGET == *32 ]]; then

@@ -1,7 +1,7 @@
 #!/bin/bash
 
 SCRIPT_REPO="https://code.videolan.org/videolan/libdvdread.git"
-SCRIPT_COMMIT="0f30df53125b564ef45903714403ce0a1e6c5e9e"
+SCRIPT_COMMIT="9acbe44df417baad08c4b8d896d876d8f8bce6e8"
 
 ffbuild_enabled() {
     [[ $VARIANT == lgpl* ]] && return -1

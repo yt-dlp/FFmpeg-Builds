@@ -1,7 +1,7 @@
 #!/bin/bash
 
 SCRIPT_REPO="https://github.com/cisco/openh264.git"
-SCRIPT_COMMIT="1bca62311e447fd9c39fc93de2c4b96cd5ce971c"
+SCRIPT_COMMIT="d6f1960cdd746f6dc2702d90a4162d483b932782"
 
 ffbuild_enabled() {
     return 0

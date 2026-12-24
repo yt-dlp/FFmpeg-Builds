@@ -1,7 +1,7 @@
 #!/bin/bash
 
 SCRIPT_REPO="https://gitlab.freedesktop.org/cairo/cairo.git"
-SCRIPT_COMMIT="07adef44b00a9765e9bdb92c4e6f3772debc83c2"
+SCRIPT_COMMIT="2b02ee86bd1595c1a354ec676324f7a323189fd3"
 
 ffbuild_depends() {
     echo base

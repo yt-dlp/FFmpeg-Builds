@@ -1,7 +1,7 @@
 #!/bin/bash
 
 SCRIPT_REPO="https://github.com/breakfastquay/rubberband.git"
-SCRIPT_COMMIT="e4296ac80b1170018a110bc326fd0d45a0eb27d6"
+SCRIPT_COMMIT="da48b9ac0961c3ce31b85ee3f51473e1300a86fa"
 
 ffbuild_depends() {
     echo base

@@ -1,7 +1,7 @@
 #!/bin/bash
 
 SCRIPT_REPO="https://github.com/sekrit-twc/zimg.git"
-SCRIPT_COMMIT="67e0603271c080e22c8429856dd4a8a56587e61e"
+SCRIPT_COMMIT="61d7ab240bcb28a8f3161d36a7d27fb1a0576167"
 
 ffbuild_enabled() {
     return 0

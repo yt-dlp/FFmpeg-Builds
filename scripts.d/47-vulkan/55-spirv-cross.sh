@@ -1,7 +1,7 @@
 #!/bin/bash
 
 SCRIPT_REPO="https://github.com/KhronosGroup/SPIRV-Cross.git"
-SCRIPT_COMMIT="57e4efcc84112abcd426dc5ec248b5339bee04f2"
+SCRIPT_COMMIT="41c2648c7d1d45b9c97922af2f6ad75e26802c29"
 
 ffbuild_enabled() {
     (( $(ffbuild_ffver) > 404 )) || return -1

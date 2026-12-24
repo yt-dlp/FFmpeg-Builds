@@ -1,7 +1,7 @@
 #!/bin/bash
 
 SCRIPT_REPO="https://github.com/intel/libva.git"
-SCRIPT_COMMIT="f052e984e0c8bf10784198cc311b23c567b1367f"
+SCRIPT_COMMIT="ef55beca983c7a6b0fa43ca6ae45a5a8e27a5a42"
 
 ffbuild_depends() {
     echo base

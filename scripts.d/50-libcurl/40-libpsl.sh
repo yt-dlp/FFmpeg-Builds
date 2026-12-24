@@ -1,10 +1,10 @@
 #!/bin/bash
 
 SCRIPT_REPO="https://github.com/rockdaboot/libpsl.git"
-SCRIPT_COMMIT="88331dae18f1824ab033f7e77880cf65814fc21a"
+SCRIPT_COMMIT="06ea770deae17bb2bd4551d3390fe2ef53826a22"
 
 SCRIPT_REPO2="https://github.com/publicsuffix/list.git"
-SCRIPT_COMMIT2="ee4f2faaca9387a7cf3d433e68484b82c9542543"
+SCRIPT_COMMIT2="fb7b2f6c14cfb03225337305b59adbc9a0fadc1e"
 
 ffbuild_enabled() {
     return 0

@@ -1,7 +1,7 @@
 #!/bin/bash
 
 SCRIPT_REPO="https://gitlab.freedesktop.org/xorg/lib/libxcursor.git"
-SCRIPT_COMMIT="15efad7ccd035f5d1ddc8d437e047569d1775fa7"
+SCRIPT_COMMIT="984085b74e04a47d1f1376744d3da570cbdfb4fb"
 
 ffbuild_enabled() {
     [[ $TARGET != linux* ]] && return -1

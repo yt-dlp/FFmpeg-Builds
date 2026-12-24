@@ -1,7 +1,7 @@
 #!/bin/bash
 
 SCRIPT_REPO="https://github.com/libgme/game-music-emu.git"
-SCRIPT_COMMIT="8238afd9503a59ffcec0e2685584d5ce819ad7c6"
+SCRIPT_COMMIT="579fc3b64ae20fe3c1adbd4561c44c9f222136b9"
 
 ffbuild_enabled() {
     return 0

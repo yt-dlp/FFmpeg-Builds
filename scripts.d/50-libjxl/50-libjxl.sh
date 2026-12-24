@@ -1,7 +1,7 @@
 #!/bin/bash
 
 SCRIPT_REPO="https://github.com/libjxl/libjxl.git"
-SCRIPT_COMMIT="a14f4e0ff32c07cbd19eae144c850e8bbfee2261"
+SCRIPT_COMMIT="191cf7e134add38459a460624ddb5fe7a16a176c"
 
 ffbuild_depends() {
     echo base

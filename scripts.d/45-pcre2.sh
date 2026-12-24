@@ -1,7 +1,7 @@
 #!/bin/bash
 
 SCRIPT_REPO="https://github.com/PCRE2Project/pcre2.git"
-SCRIPT_COMMIT="49d26bca00694ae940adde6d8bd056d8bfc168fa"
+SCRIPT_COMMIT="4f51bb7a506f8e2c7b89cfe08a8c07c832f5ad50"
 
 ffbuild_enabled() {
     return 0

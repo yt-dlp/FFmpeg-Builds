@@ -1,7 +1,7 @@
 #!/bin/bash
 
 SCRIPT_REPO="https://gitlab.freedesktop.org/xorg/lib/libxfixes.git"
-SCRIPT_COMMIT="156e1e39c518f0443073e9c27071e4eceb02e3c0"
+SCRIPT_COMMIT="993a1d37014fdcd0c89791927219a0daa759e77b"
 
 ffbuild_enabled() {
     [[ $TARGET != linux* ]] && return -1

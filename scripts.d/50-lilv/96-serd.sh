@@ -1,7 +1,7 @@
 #!/bin/bash
 
 SCRIPT_REPO="https://github.com/drobilla/serd.git"
-SCRIPT_COMMIT="b621b0bc790d1e8102d3138ead16b974ddda8432"
+SCRIPT_COMMIT="3c7e7b1c1376083c4236e95f13e4f495dfb2e5cc"
 
 ffbuild_enabled() {
     return 0

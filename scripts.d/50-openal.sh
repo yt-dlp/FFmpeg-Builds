@@ -1,7 +1,7 @@
 #!/bin/bash
 
 SCRIPT_REPO="https://github.com/kcat/openal-soft.git"
-SCRIPT_COMMIT="0609c8df5848040a13d67d790ac65ed95fad265f"
+SCRIPT_COMMIT="a4e571f67b1a0315d31585aea88609260d7402ab"
 
 ffbuild_enabled() {
     (( $(ffbuild_ffver) > 501 )) || return -1

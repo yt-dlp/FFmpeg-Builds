@@ -1,7 +1,7 @@
 #!/bin/bash
 
 SCRIPT_REPO="https://github.com/madler/zlib.git"
-SCRIPT_COMMIT="99623ef7097352da7993ba614161fd6a311e046e"
+SCRIPT_COMMIT="3a4e51569cbdf19726935cd308e69d395d051935"
 
 ffbuild_enabled() {
     return 0

@@ -1,7 +1,7 @@
 #!/bin/bash
 
 SCRIPT_REPO="https://gitlab.freedesktop.org/xorg/lib/libpciaccess.git"
-SCRIPT_COMMIT="e33aa5fd28f63b9842e36c1a8a954577eec042e3"
+SCRIPT_COMMIT="242f9f1c03d41e6537478c47b106c751bb0a2077"
 
 ffbuild_depends() {
     echo base

@@ -1,7 +1,7 @@
 #!/bin/bash
 
 SCRIPT_REPO="https://github.com/ggml-org/whisper.cpp.git"
-SCRIPT_COMMIT="aba02defd6bb6ff5de63721c21e3456645c153e2"
+SCRIPT_COMMIT="c331e9ca30b539cb5104150cabd654b6d6cd011c"
 
 ffbuild_depends() {
     echo base

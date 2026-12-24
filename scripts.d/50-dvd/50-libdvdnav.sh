@@ -1,7 +1,7 @@
 #!/bin/bash
 
 SCRIPT_REPO="https://code.videolan.org/videolan/libdvdnav.git"
-SCRIPT_COMMIT="8147ccd35e5aae4afdd21171cf7b6b4d8f179d28"
+SCRIPT_COMMIT="39e8c210d07b718779f9b5cf316219bdf3350bb3"
 
 ffbuild_enabled() {
     [[ $VARIANT == lgpl* ]] && return -1

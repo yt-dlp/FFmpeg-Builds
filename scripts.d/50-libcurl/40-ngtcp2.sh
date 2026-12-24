@@ -1,7 +1,7 @@
 #!/bin/bash
 
 SCRIPT_REPO="https://github.com/ngtcp2/ngtcp2.git"
-SCRIPT_COMMIT="9595a0dda7990b95cc2ff728d2524d7db0a8b7f3"
+SCRIPT_COMMIT="560ed2ec1ecc30c853a46da203276734f86e136a"
 
 ffbuild_depends() {
     echo base

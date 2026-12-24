@@ -1,7 +1,7 @@
 #!/bin/bash
 
 SCRIPT_REPO="https://gitlab.freedesktop.org/xorg/lib/libxinerama.git"
-SCRIPT_COMMIT="92d8f35d672537721dcd3a071d04306aa065c29b"
+SCRIPT_COMMIT="1382a382e6435167767db687d88817dbc8e0deaf"
 
 ffbuild_enabled() {
     [[ $TARGET != linux* ]] && return -1

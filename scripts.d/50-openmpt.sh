@@ -1,7 +1,7 @@
 #!/bin/bash
 
 SCRIPT_REPO="https://github.com/OpenMPT/openmpt.git"
-SCRIPT_COMMIT="ad7ba02b3fd1212e65cca02c41476af4368491ce"
+SCRIPT_COMMIT="816a028e2c5c26ad49819b49ee4c04c2c324e35f"
 
 ffbuild_depends() {
     echo base

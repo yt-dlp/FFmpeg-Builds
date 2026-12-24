@@ -1,7 +1,7 @@
 #!/bin/bash
 
 SCRIPT_REPO="https://github.com/drobilla/zix.git"
-SCRIPT_COMMIT="17d632393f5addb6fa24dda2927b96515407cca7"
+SCRIPT_COMMIT="3a026cd65b26eba0c8c60c7f8fdaa9acd97ba4b6"
 
 ffbuild_enabled() {
     return 0

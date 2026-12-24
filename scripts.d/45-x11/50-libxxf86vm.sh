@@ -1,7 +1,7 @@
 #!/bin/bash
 
 SCRIPT_REPO="https://gitlab.freedesktop.org/xorg/lib/libxxf86vm.git"
-SCRIPT_COMMIT="cf0c73fe2d5847eec3fb966487769f460c722cc4"
+SCRIPT_COMMIT="57ffe60c745f3e42f16f944e15ae1815ad787e94"
 
 ffbuild_enabled() {
     [[ $TARGET != linux* ]] && return -1

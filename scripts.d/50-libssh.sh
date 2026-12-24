@@ -1,7 +1,7 @@
 #!/bin/bash
 
 SCRIPT_REPO="https://gitlab.com/libssh/libssh-mirror.git"
-SCRIPT_COMMIT="5138d46fd3b844d525b05938bf55a6d0d924c8d2"
+SCRIPT_COMMIT="61243d661d938c8aada4983039ec05ce31822b2d"
 
 ffbuild_depends() {
     echo base

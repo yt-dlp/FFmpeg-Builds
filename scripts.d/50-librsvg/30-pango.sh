@@ -1,7 +1,7 @@
 #!/bin/bash
 
 SCRIPT_REPO="https://github.com/GNOME/pango.git"
-SCRIPT_COMMIT="6bd640fdbdfe4d751cc17e0fff25caa6a372d303"
+SCRIPT_COMMIT="f6fbb7cc45e577fa95c95ee434282613b87822a7"
 
 ffbuild_depends() {
     echo base

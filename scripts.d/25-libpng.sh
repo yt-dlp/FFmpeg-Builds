@@ -1,7 +1,7 @@
 #!/bin/bash
 
 SCRIPT_REPO="https://github.com/glennrp/libpng.git"
-SCRIPT_COMMIT="5408ee7a2e56555cc4b0acc4051ae241fee38cf3"
+SCRIPT_COMMIT="cd08bc1a156bbea2a981977936c7405d985a06f6"
 
 ffbuild_depends() {
     echo base

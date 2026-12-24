@@ -1,7 +1,7 @@
 #!/bin/bash
 
 SCRIPT_REPO="https://gitlab.freedesktop.org/glvnd/libglvnd.git"
-SCRIPT_COMMIT="8731041dbd78566bffafb5145aec8b8df8b5260e"
+SCRIPT_COMMIT="cb80b23fd3d85c25c3d9c026b9828093d8e7fb27"
 
 ffbuild_enabled() {
     [[ $TARGET != linux* ]] && return -1

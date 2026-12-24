@@ -1,7 +1,7 @@
 #!/bin/bash
 
 SCRIPT_REPO="https://github.com/curl/curl.git"
-SCRIPT_COMMIT="d999cc6c6bb1f73ca60593355e522f97240317ad"
+SCRIPT_COMMIT="94d770a2381180ae43a2e9a747a513a36face97d"
 
 ffbuild_depends() {
     echo base

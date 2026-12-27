@@ -24,9 +24,9 @@ ffbuild_dockerdl() {
 }
 
 ffbuild_dockerbuild() {
-    if (( $FFVER < 800 )); then
+    if (( $FFVER < 900 )); then
         cd ffnvcodec3
-    elif (( $FFVER <= 801 )); then
+    elif (( $FFVER <= 901 )); then
         cd ffnvcodec2
     else
         cd ffnvcodec

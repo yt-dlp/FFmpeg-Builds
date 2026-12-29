@@ -2,7 +2,7 @@ ARG GH_REPO=ghcr.io/ffmpeg-builds/ffmpeg-builds
 ARG BASE_TAG_SUFFIX=
 FROM $GH_REPO/base:latest${BASE_TAG_SUFFIX}
 
-RUN --mount=src=ct-ng-config,dst=/.config \
+RUN --mount=src=ct-ng-config,dst=/.config --mount=src=patches,dst=/patches \
     git clone --filter=blob:none https://github.com/crosstool-ng/crosstool-ng.git /ct-ng && cd /ct-ng && \
     ./bootstrap && \
     ./configure --enable-local && \
